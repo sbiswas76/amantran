@@ -130,7 +130,7 @@
       this.droneOsc1 = null;
       this.droneOsc2 = null;
       this.melodyTimer = null;
-      
+
       this.scale = [220.00, 247.50, 275.00, 330.00, 371.25, 440.00, 495.00, 550.00];
       this.melodyPattern = [0, 1, 2, 3, 4, 3, 2, 1, 0, 2, 3, 5, 4, 3, 2, 0, 3, 4, 5, 6, 7, 5, 4, 3, 4, 3, 2, 1, 0];
       this.patternIndex = 0;
@@ -206,7 +206,7 @@
 
       const now = this.ctx.currentTime;
       const chimeFreqs = [523.25, 659.25, 783.99, 1046.50];
-      
+
       chimeFreqs.forEach((f, i) => {
         const osc = this.ctx.createOscillator();
         const gain = this.ctx.createGain();
@@ -257,11 +257,11 @@
       this.isPlaying = false;
       if (this.melodyTimer) clearTimeout(this.melodyTimer);
       if (this.droneOsc1) {
-        try { this.droneOsc1.stop(); this.droneOsc1.disconnect(); } catch (e) {}
+        try { this.droneOsc1.stop(); this.droneOsc1.disconnect(); } catch (e) { }
         this.droneOsc1 = null;
       }
       if (this.droneOsc2) {
-        try { this.droneOsc2.stop(); this.droneOsc2.disconnect(); } catch (e) {}
+        try { this.droneOsc2.stop(); this.droneOsc2.disconnect(); } catch (e) { }
         this.droneOsc2 = null;
       }
     }
@@ -298,7 +298,7 @@
     init() {
       this.resize();
       window.addEventListener('resize', () => this.resize());
-      
+
       for (let i = 0; i < this.numHearts; i++) {
         this.hearts.push(this.createHeart(true));
       }
@@ -517,7 +517,7 @@
           }
           blowBtn.innerHTML = '<span>✨ मेणबत्ती पुन्हा पेटवा</span>';
           if (hintText) hintText.textContent = '🎉 साजिरीला वाढदिवसाच्या अनंत शुभेच्छा!';
-          
+
           currentBlessings += 1;
           localStorage.setItem('mulebar_blessings_count', currentBlessings);
           if (counterEl) counterEl.textContent = currentBlessings;
@@ -578,7 +578,7 @@
     if (shareBtn) {
       shareBtn.addEventListener('click', () => {
         const shareUrl = window.location.href;
-        const shareText = `🕉️ *शुभ मंगलम्* 🕉️\n\nनवीन वास्तूच्या शुभ प्रवेशाचा मंगल सोहळा आणि साजिरीच्या वाढदिवसाच्या आनंदाचा सुंदर मिलाफ!\n\nसस्नेह निमंत्रण:\nगृहप्रवेश व साजिरीचा वाढदिवस समारंभ 🎉🏡\n\n📅 दिनांक: ०३ ऑक्टोबर २०२६ (शनिवार)\n⏰ स्नेहभोजन: सायंकाळी ०६.०० वा. पासून\n📍 ठिकाण: Flat No. 301, Narayana Enclave, Wadi Dhaba, नागपूर\n\nआपण सहकुटुंब उपस्थित राहून प्रेम व आशीर्वाद द्यावे ही नम्र विनंती.\n- मुळेबर परिवार\n\n👉 डिजिटल आमंत्रण पत्रिका पाहण्यासाठी येथे क्लिक करा: \n${shareUrl}`;
+        const shareText = `🕉️ *शुभ मंगलम्* 🕉️\n\nनवीन वास्तूच्या शुभ प्रवेशाचा मंगल सोहळा आणि साजिरीच्या वाढदिवसाच्या आनंदाचा सुंदर मिलाफ!\n\nसस्नेह निमंत्रण:\nगृहप्रवेश व साजिरीचा वाढदिवस समारंभ 🎉🏡\n\n📅 दिनांक: ०३ ऑक्टोबर २०२६ (शनिवार)\n⏰ स्नेहभोजन: सायंकाळी ०६.०० वा. पासून\n📍 ठिकाण: Flat No. 301, Narayana Enclave, Wadi Dhaba, नागपूर\n\nआपण सहकुटुंब उपस्थित राहून प्रेम व आशीर्वाद द्यावे ही नम्र विनंती.\n- मुळेवार परिवार\n\n👉 डिजिटल आमंत्रण पत्रिका पाहण्यासाठी येथे क्लिक करा: \n${shareUrl}`;
 
         const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`;
         window.open(whatsappUrl, '_blank');
