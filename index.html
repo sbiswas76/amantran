@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="mr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>गृहप्रवेश व वाढदिवस समारंभ | सस्नेह निमंत्रण पत्रिका - मुळेबर परिवार</title>
+
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description"
+    content="नवीन वास्तूच्या शुभ प्रवेशाचा मंगल सोहळा आणि साजिरीच्या वाढदिवसाच्या आनंदाचा सुंदर मिलाफ! ०३ ऑक्टोबर २०२६, नागपूर. सस्नेह निमंत्रण - मुळेबर परिवार.">
+  <meta name="keywords"
+    content="गृहप्रवेश, वाढदिवस समारंभ, Griha Pravesh, Birthday, Sajiri Mulekar, नागपूर, Marathi Invitation, Digital Patrika">
+  <meta name="author" content="मुळेबर परिवार (Mulekar Family)">
+  <meta name="theme-color" content="#800020">
+
+  <!-- Open Graph / WhatsApp Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="🕉️ गृहप्रवेश व वाढदिवस समारंभ | सस्नेह निमंत्रण - मुळेबर परिवार">
+  <meta property="og:description"
+    content="नवीन वास्तूच्या शुभ प्रवेशाचा मंगल सोहळा आणि साजिरीच्या वाढदिवसाच्या आनंदाचा सुंदर मिलाफ! ०३ ऑक्टोबर २०२६, नागपूर. आपण सहकुटुंब उपस्थित राहावे ही नम्र विनंती.">
+  <meta property="og:image" content="assets/images/sajiri_portrait.jpg">
+  <meta property="og:locale" content="mr_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="🕉️ गृहप्रवेश व वाढदिवस समारंभ निमंत्रण">
+  <meta name="twitter:description" content="०३ ऑक्टोबर २०२६, नागपूर. साजिरीचा वाढदिवस व गृहप्रवेश सोहळा.">
+  <meta name="twitter:image" content="assets/images/sajiri_portrait.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+
+  <!-- Google Fonts for authentic Royal Marathi & Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Great+Vibes&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Rozha+One&family=Yatra+One&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Background Festive Audio (Ganesh Vandana) -->
+  <audio id="bg-audio" src="assets/music/Ganesh%20Vandana.mp3" preload="auto" loop></audio>
+
+  <!-- Falling Red Hearts Canvas -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sound & Quick Action Sticky Controls -->
+  <aside class="floating-controls" aria-label="Quick Actions">
+    <button id="music-toggle-btn" class="control-btn" title="संगीत सुरू/बंद करा (Toggle Festive Music)"
+      aria-label="Toggle Background Music">
+      <span class="music-icon" id="music-icon">🪈</span>
+      <span class="music-waves" id="music-waves">
+        <span></span><span></span><span></span><span></span>
+      </span>
+      <span class="btn-text">संगीत</span>
+    </button>
+    <button id="petals-toggle-btn" class="control-btn" title="हार्ट्स वर्षाव सुरू/बंद करा (Toggle Floating Hearts)"
+      aria-label="Toggle Falling Hearts">
+      <span>❤️</span>
+    </button>
+    <button id="lang-toggle-btn" class="control-btn" title="मराठी / English भाषा बदला"
+      aria-label="Toggle English Subtitles">
+      <span id="lang-label">EN</span>
+    </button>
+  </aside>
+
+  <!-- ================================================================= -->
+  <!-- 1. ANIMATED OPENING SCREEN (Royal Envelope / Patrika Gate)        -->
+  <!-- ================================================================= -->
+  <div id="opening-screen" class="opening-overlay" role="dialog" aria-modal="true" aria-label="Invitation Cover">
+    <div class="envelope-container">
+      <div class="toran-decor top-toran-envelope"></div>
+
+      <div class="envelope-card">
+        <div class="gold-corner top-left"></div>
+        <div class="gold-corner top-right"></div>
+        <div class="gold-corner bottom-left"></div>
+        <div class="gold-corner bottom-right"></div>
+
+        <div class="envelope-inner-content">
+          <div class="om-symbol-seal">
+            <span class="sacred-om">ॐ</span>
+            <div class="glow-ring"></div>
+          </div>
+
+          <p class="shubh-text">|| श्री गणेशाय नमः ||</p>
+          <p class="shubh-tag">🕉️ शुभ मंगलम् 🕉️</p>
+
+          <h2 class="envelope-title">सस्नेह निमंत्रण</h2>
+          <p class="envelope-subtitle">गृहप्रवेश व वाढदिवस समारंभ</p>
+
+          <div class="envelope-meta">
+            <span class="date-badge">📅 ०३ ऑक्टोबर २०२६</span>
+            <span class="venue-badge">📍 नागपूर</span>
+          </div>
+
+          <div class="wax-seal-wrapper">
+            <button id="open-card-btn" class="wax-seal-btn" aria-label="आमंत्रण उघडा">
+              <span class="seal-icon">📜</span>
+              <span class="seal-text">आमंत्रण उघडा</span>
+              <span class="seal-sub">Open Invitation</span>
+              <span class="touch-hint">👆 येथे स्पर्श करा</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================= -->
+  <!-- MAIN INVITATION CARD CONTAINER                                    -->
+  <!-- ================================================================= -->
+  <div class="invitation-wrapper" id="main-content">
+
+    <!-- Top Garland / Mango Leaves & Marigold Toran -->
+    <header class="card-header-decor">
+      <div class="toran-garland" aria-hidden="true"></div>
+      <div class="hanging-diyas-bar" aria-hidden="true">
+        <div class="hanging-diya left-diya">
+          <div class="chain"></div>
+          <div class="brass-lamp">
+            <div class="diya-flame"></div>
+          </div>
+        </div>
+        <div class="center-om-container">
+          <span class="header-om-icon">ॐ</span>
+        </div>
+        <div class="hanging-diya right-diya">
+          <div class="chain"></div>
+          <div class="brass-lamp">
+            <div class="diya-flame"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="invitation-card-body">
+
+      <!-- Ornate Outer Border Frame -->
+      <div class="ornate-border-frame">
+        <div class="corner-flourish tl"></div>
+        <div class="corner-flourish tr"></div>
+        <div class="corner-flourish bl"></div>
+        <div class="corner-flourish br"></div>
+
+        <div class="side-garlands-decor left-side-decor"></div>
+        <div class="side-garlands-decor right-side-decor"></div>
+
+        <!-- ============================================================= -->
+        <!-- 2. HERO SECTION                                               -->
+        <!-- ============================================================= -->
+        <section class="hero-section" id="hero" aria-labelledby="hero-title">
+          <div class="shubh-blessing-bar">
+            <span class="flourish-star">✦</span>
+            <span class="shubh-caption">🕉️ शुभ मंगलम् 🕉️</span>
+            <span class="flourish-star">✦</span>
+          </div>
+
+          <!-- Dual Visual Emblems: House & Cake -->
+          <div class="hero-visual-combo">
+            <div class="hero-visual-item house-icon-box">
+              <div class="kalash-graphic" title="मंगल कलश">
+                <span class="kalash-coconut">🥥</span>
+                <span class="kalash-pot">🏺</span>
+              </div>
+              <span class="visual-label">गृहप्रवेश</span>
+            </div>
+            <div class="divider-swirl">
+              <span class="swirl-icon">✨</span>
+            </div>
+            <div class="hero-visual-item cake-icon-box">
+              <div class="cake-graphic" title="वाढदिवस केक">
+                <span class="cake-candles">🕯️</span>
+                <span class="cake-body">🎂</span>
+              </div>
+              <span class="visual-label">वाढदिवस</span>
+            </div>
+          </div>
+
+          <!-- Main Marathi Event Title matching invitation card exactly -->
+          <div class="hero-main-title-box">
+            <div class="roof-motif-container">
+              <svg class="roof-svg" viewBox="0 0 120 40" aria-hidden="true">
+                <path d="M10 35 L60 8 L110 35" fill="none" stroke="#900C3F" stroke-width="4" stroke-linecap="round" />
+                <path d="M45 16 L45 8 L55 8 L55 22" fill="none" stroke="#900C3F" stroke-width="2.5" />
+              </svg>
+            </div>
+            <h1 class="main-event-heading" id="hero-title">
+              <span class="title-word-griha">गृहप्रवेश</span>
+              <span class="title-word-va">व</span>
+              <span class="title-word-birthday">वाढदिवस</span>
+              <span class="title-word-samarambh">समारंभ</span>
+            </h1>
+          </div>
+
+          <!-- Highlight Tagline -->
+          <div class="event-tagline-box">
+            <p class="tagline-marathi">नवीन वास्तूच्या शुभ प्रवेशाचा मंगल सोहळा आणि वाढदिवसाच्या आनंदाचा सुंदर मिलाफ!
+            </p>
+            <p class="tagline-english subtitle-text" style="display:none;">A blissful union of auspicious Housewarming
+              and joyful Birthday celebration!</p>
+          </div>
+
+          <!-- Date & Snehbhojan Highlight Badges -->
+          <div class="hero-badges-row">
+            <div class="hero-pill-badge date-pill">
+              <div class="pill-icon-circle">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path
+                    d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11zM7 11h5v5H7z" />
+                </svg>
+              </div>
+              <div class="pill-text-block">
+                <span class="pill-label">दिनांक :</span>
+                <span class="pill-value">०३ ऑक्टोबर २०२६</span>
+                <span class="pill-sub">शनिवार (Saturday)</span>
+              </div>
+            </div>
+
+            <div class="hero-pill-badge time-pill">
+              <div class="pill-icon-circle">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+              </div>
+              <div class="pill-text-block">
+                <span class="pill-label">स्नेहभोजन :</span>
+                <span class="pill-value">सायंकाळी ०६.०० वा.</span>
+                <span class="pill-sub">ते आपल्या आगमनापर्यंत</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Divider flourish -->
+        <div class="golden-flourish-divider" aria-hidden="true">
+          <span class="line"></span>
+          <span class="motif">🌺 ✦ 🌺</span>
+          <span class="line"></span>
+        </div>
+
+        <!-- ============================================================= -->
+        <!-- 3. INVITATION MESSAGE SECTION                                 -->
+        <!-- ============================================================= -->
+        <section class="invitation-message-section card-inner-panel" aria-labelledby="invitation-heading">
+          <div class="card-ornament top-ornament"></div>
+          <h2 class="section-title-ornate" id="invitation-heading">
+            <span class="leaf-icon">🌿</span>
+            <span>सस्नेह निमंत्रण</span>
+            <span class="leaf-icon">🌿</span>
+          </h2>
+
+          <div class="invitation-quote-box">
+            <p class="marathi-quote-line">आपण सहकुटुंब उपस्थित राहून</p>
+            <p class="marathi-quote-line highlight-quote">या आनंदाच्या प्रसंगी आपले प्रेम व आशीर्वाद द्यावे,</p>
+            <p class="marathi-quote-line">ही नम्र विनंती.</p>
+          </div>
+
+          <div class="english-translation-box subtitle-text" style="display:none;">
+            <p>"We cordially invite you with family to grace this joyous double celebration of our Housewarming and
+              Birthday, and bless us with your warm presence."</p>
+          </div>
+
+          <div class="sacred-shlok-card">
+            <p class="shlok-text">॥ गृहं तिष्ठति यत्रैव सुखं शांतिः समन्विता ॥</p>
+            <p class="shlok-text">॥ वास्तू देवो नमस्तुभ्यं प्रसन्नो भव सर्वदा ॥</p>
+            <span class="shlok-meaning">वास्तू देवता आणि ईश्वराच्या कृपेने नवीन घरात सुख, समृद्धी आणि शांतता
+              नांदो!</span>
+          </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- 4. LIVE COUNTDOWN SECTION                                     -->
+        <!-- ============================================================= -->
+        <section class="countdown-section card-inner-panel" id="countdown-section" aria-labelledby="countdown-heading">
+          <div class="countdown-header">
+            <span class="timer-icon">⏳</span>
+            <h2 id="countdown-heading" class="countdown-title">मंगलोत्सवाची वेळ</h2>
+            <p class="countdown-subtitle">शुभ दिवस उजाडण्यास उर्वरित वेळ (Countdown to 03 Oct 2026)</p>
+          </div>
+
+          <div class="countdown-grid" id="countdown-timer" aria-live="polite">
+            <div class="countdown-box">
+              <div class="flip-card-number" id="cd-days">00</div>
+              <span class="countdown-unit">दिवस (Days)</span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-box">
+              <div class="flip-card-number" id="cd-hours">00</div>
+              <span class="countdown-unit">तास (Hours)</span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-box">
+              <div class="flip-card-number" id="cd-minutes">00</div>
+              <span class="countdown-unit">मिनिटे (Mins)</span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-box">
+              <div class="flip-card-number highlight-sec" id="cd-seconds">00</div>
+              <span class="countdown-unit">सेकंद (Secs)</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Divider flourish -->
+        <div class="golden-flourish-divider" aria-hidden="true">
+          <span class="line"></span>
+          <span class="motif">🪔 ✦ 🪔</span>
+          <span class="line"></span>
+        </div>
+
+        <!-- ============================================================= -->
+        <!-- 5. EVENT DETAILS & SCHEDULE                                   -->
+        <!-- ============================================================= -->
+        <section class="schedule-section card-inner-panel" aria-labelledby="schedule-heading">
+          <h2 class="section-title-ornate" id="schedule-heading">
+            <span class="leaf-icon">⚜️</span>
+            <span>कार्यक्रमाची रूपरेषा</span>
+            <span class="leaf-icon">⚜️</span>
+          </h2>
+          <p class="section-subtitle">शनिवार, ०३ ऑक्टोबर २०२६ (Saturday, 03 Oct 2026)</p>
+
+          <div class="timeline-container">
+
+            <!-- Timeline Item 1: Vastu Pooja -->
+            <div class="timeline-card">
+              <div class="timeline-icon">🪔</div>
+              <div class="timeline-content">
+                <div class="timeline-badge">विधी व पूजा</div>
+                <h3 class="timeline-title">वास्तू पूजा व गृहप्रवेश विधी</h3>
+                <p class="timeline-desc">मंगल कलश स्थापना, सत्यनारायण व वास्तू होम विधी</p>
+                <div class="timeline-time">⏰ दुपारी १२.०० वा. नंतर</div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 2: Birthday Cake Cutting -->
+            <div class="timeline-card highlight-card">
+              <div class="timeline-icon">🎂</div>
+              <div class="timeline-content">
+                <div class="timeline-badge birthday-badge">साजिरीचा वाढदिवस</div>
+                <h3 class="timeline-title">केक कटिंग व वाढदिवस सोहळा</h3>
+                <p class="timeline-desc">लाडक्या साजिरीचा वाढदिवस साजरा करणे व शुभाशीर्वाद</p>
+                <div class="timeline-time">⏰ सायंकाळी ०७.०० वा.</div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 3: Sneh Bhojan -->
+            <div class="timeline-card special-feast-card">
+              <div class="timeline-icon">🍽️</div>
+              <div class="timeline-content">
+                <div class="timeline-badge feast-badge">स्नेहभोजन</div>
+                <h3 class="timeline-title">स्नेहभोजन व आनंद सोहळा</h3>
+                <p class="timeline-desc">आपल्या सहवासात स्वादिष्ट पारंपरिक भोजनाचा आस्वाद</p>
+                <div class="timeline-time">⏰ सायंकाळी ०६.०० वा. ते आपल्या आगमनापर्यंत</div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Divider flourish -->
+        <div class="golden-flourish-divider" aria-hidden="true">
+          <span class="line"></span>
+          <span class="motif">🎈 ✦ 🎂 ✦ 🎈</span>
+          <span class="line"></span>
+        </div>
+
+        <!-- ============================================================= -->
+        <!-- 6. BIRTHDAY CELEBRATION SPECIAL (साजिरी राकेश मुळेबर)         -->
+        <!-- ============================================================= -->
+        <section class="birthday-special-section card-inner-panel" id="birthday-section"
+          aria-labelledby="birthday-heading">
+          <div class="birthday-decor-balloons" aria-hidden="true">
+            <span class="balloon b-pink">🎈</span>
+            <span class="balloon b-gold">🎈</span>
+            <span class="balloon b-purple">🎈</span>
+          </div>
+
+          <div class="birthday-card-container">
+            <div class="birthday-script-title">Happy Birthday</div>
+
+            <div class="birthday-name-banner">
+              <div class="banner-ribbon-left"></div>
+              <h2 id="birthday-heading" class="birthday-person-name">साजिरी राकेश मुळेबर</h2>
+              <div class="banner-ribbon-right"></div>
+            </div>
+
+            <p class="birthday-marathi-wish">
+              "आनंदाचे क्षण, गोड आठवणी आणि उदंड आयुष्याची सोनेरी पहाट... साजिरीला वाढदिवसाच्या प्रेमळ शुभेच्छा!"
+            </p>
+
+            <!-- Birthday Portrait Showcase with Child's Real Uploaded Photo -->
+            <div class="birthday-showcase-row">
+              <div class="bday-photo-frame">
+                <img src="assets/images/sajiri_portrait.jpg" alt="साजिरी राकेश मुळेबर - वाढदिवस" class="bday-img">
+                <div class="photo-glow-border"></div>
+                <div class="bday-name-tag">साजिरी ✨</div>
+              </div>
+
+              <div class="interactive-cake-box">
+                <div class="cake-illustration-wrapper">
+                  <div class="interactive-candle" id="main-candle">
+                    <div class="candle-flame" id="candle-flame"></div>
+                    <div class="candle-smoke" id="candle-smoke"></div>
+                    <div class="candle-stick"></div>
+                  </div>
+                  <img src="assets/images/birthday_cake.jpg" alt="साजिरीचा वाढदिवस केक" class="cake-visual-img"
+                    loading="lazy">
+                </div>
+
+                <div class="candle-action-area">
+                  <button id="blow-candle-btn" class="action-btn gold-shimmer-btn">
+                    <span id="blow-btn-icon">🎂</span>
+                    <span id="blow-btn-text">मेणबत्ती विझवा व आशीर्वाद द्या!</span>
+                  </button>
+                  <p class="candle-hint" id="candle-hint-text">👆 बटणावर क्लिक करून साजिरीला डिजिटल शुभेच्छा द्या!</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Wishes Counter / Interactive Blessing Trigger -->
+            <div class="wishes-counter-box" id="wishes-box">
+              <div class="bless-icon">❤️</div>
+              <div class="wishes-info">
+                <span class="wishes-count-num" id="blessings-counter">१०८</span>
+                <span class="wishes-count-label">शुभेच्छा व आशीर्वाद प्राप्त झाले आहेत!</span>
+              </div>
+              <button id="give-blessing-btn" class="action-btn bless-btn" title="आशीर्वाद द्या">
+                <span>❤️ आशीर्वाद द्या</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Divider flourish -->
+        <div class="golden-flourish-divider" aria-hidden="true">
+          <span class="line"></span>
+          <span class="motif">🌸 ✦ 🌸</span>
+          <span class="line"></span>
+        </div>
+
+        <!-- ============================================================= -->
+        <!-- 7. FAMILY / HOSTS SECTION (आपले स्नेहांकित)                    -->
+        <!-- ============================================================= -->
+        <section class="family-hosts-section card-inner-panel" id="hosts-section" aria-labelledby="hosts-heading">
+
+          <div class="hosts-plaque">
+            <div class="plaque-top-filigree"></div>
+
+            <div class="plaque-title-badge">
+              <span class="plaque-star">✨</span>
+              <h2 id="hosts-heading" class="plaque-title">आपले स्नेहांकित</h2>
+              <span class="plaque-star">✨</span>
+            </div>
+
+            <div class="hosts-list">
+              <div class="host-name-card">
+                <div class="host-icon">🌸</div>
+                <div class="host-name">श्रीमती ललिता दिवाकर मुळेबर</div>
+              </div>
+
+              <div class="hosts-separator-flower">
+                <span>✦ 🌺 ✦</span>
+              </div>
+
+              <div class="host-name-card">
+                <div class="host-icon">🌸</div>
+                <div class="host-name">श्रीमती स्नेहा राकेश मुळेबर</div>
+              </div>
+            </div>
+
+            <div class="family-honor-tag">
+              <span>समस्त मुळेबर परिवार</span>
+            </div>
+
+            <div class="hosts-contact-actions">
+              <a href="tel:+919876543210" class="action-btn outline-btn contact-btn">
+                <span>📞 संपर्क / Call Host</span>
+              </a>
+            </div>
+
+            <div class="plaque-bottom-filigree"></div>
+          </div>
+
+        </section>
+
+        <!-- Divider flourish -->
+        <div class="golden-flourish-divider" aria-hidden="true">
+          <span class="line"></span>
+          <span class="motif">📍 ✦ 🗺️ ✦ 📍</span>
+          <span class="line"></span>
+        </div>
+
+        <!-- ============================================================= -->
+        <!-- 8. VENUE & LOCATION SECTION (ठिकाण)                           -->
+        <!-- ============================================================= -->
+        <section class="location-section card-inner-panel" id="location-section" aria-labelledby="location-heading">
+          <div class="location-roof-badge">
+            <span class="loc-hut-icon">🏡</span>
+            <h2 id="location-heading" class="location-badge-title">ठिकाण (Venue)</h2>
+          </div>
+
+          <div class="venue-address-card">
+            <p class="venue-line-primary">Flat No. 301, Narayana Enclave,</p>
+            <p class="venue-line-secondary">Wadi Dhaba, नागपूर</p>
+
+            <div class="venue-actions-row">
+              <a id="get-directions-btn" class="action-btn primary-gold-btn"
+                href="https://maps.google.com/?q=Flat+No.+301+Narayana+Enclave+Wadi+Dhaba+Nagpur" target="_blank"
+                rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path
+                    d="M21.71 11.29l-9-9a.996.996 0 0 0-1.41 0l-9 9a.996.996 0 0 0 0 1.41l9 9c.39.39 1.02.39 1.41 0l9-9a.996.996 0 0 0 0-1.41zM14 14.5V12h-4v3H8v-4c0-.55.45-1 1-1h5V7.5l3.5 3.5-3.5 3.5z" />
+                </svg>
+                <span>Get Directions (Google Maps)</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- 9. FINAL BLESSING / THANK YOU BANNER                          -->
+        <!-- ============================================================= -->
+        <section class="final-blessing-section" aria-label="Closing Blessing">
+
+          <!-- Ornate Maroon Banner matching card bottom -->
+          <div class="courtesy-banner">
+            <div class="namaste-icon left-namaste" title="नमस्ते">🙏</div>
+            <div class="courtesy-text-wrap">
+              <h2 class="courtesy-line-main">आपली उपस्थिती हाच आमच्यासाठी आनंदाचा क्षण!</h2>
+              <p class="courtesy-line-sub">आपले शुभाशीर्वाद सदैव आमच्या पाठीशी राहो.</p>
+            </div>
+            <div class="namaste-icon right-namaste" title="नमस्ते">🙏</div>
+          </div>
+
+          <!-- Bottom Footer Info -->
+          <footer class="invitation-footer">
+            <div class="footer-family-sign">
+              <p class="family-label">॥ सादर निमंत्रक ॥</p>
+              <p class="family-title">श्रीमती ललिता दिवाकर मुळेबर व मुळेबर परिवार</p>
+              <p class="family-loc">नागपूर (Nagpur, Maharashtra)</p>
+            </div>
+
+            <div class="back-to-top-wrap">
+              <button id="back-to-top-btn" class="back-to-top-btn" aria-label="वर जा (Back to top)">
+                <span>▲ वर जा (Top)</span>
+              </button>
+            </div>
+
+            <p class="copyright-note">✨ ॐ सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै ✨</p>
+          </footer>
+
+        </section>
+
+      </div> <!-- End ornate-border-frame -->
+
+    </main>
+
+  </div> <!-- End invitation-wrapper -->
+
+  <!-- Toast Notification Container -->
+  <div id="toast-notification" class="toast-notification" role="alert" aria-live="assertive"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
