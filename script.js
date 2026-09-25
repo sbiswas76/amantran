@@ -1,6 +1,6 @@
 /**
  * गृहप्रवेश व वाढदिवस समारंभ | Digital Invitation Interactive Engine
- * Mulekar Family - 03 October 2026
+ * Mulebar Family - 03 October 2026
  */
 
 (function () {
@@ -11,11 +11,11 @@
   // =========================================================================
   const EVENT_DETAILS = {
     title: 'गृहप्रवेश व वाढदिवस समारंभ',
-    birthdayPerson: 'साजिरी राकेश मुळेकर',
+    birthdayPerson: 'साजिरी राकेश मुळेबर',
     dateMarathi: '०३ ऑक्टोबर २०२६',
     targetTimestamp: new Date('2026-10-03T18:00:00+05:30').getTime(),
     venue: 'Flat No. 301, Narayana Enclave, Wadi Dhaba, नागपूर',
-    hosts: 'श्रीमती ललिता दिवाकर मुळेकर व श्रीमती स्नेहा राकेश मुळेकर'
+    hosts: 'श्रीमती ललिता दिवाकर मुळेबर व श्रीमती स्नेहा राकेश मुळेबर'
   };
 
   // =========================================================================
@@ -501,7 +501,7 @@
     const blessBtn = document.getElementById('give-blessing-btn');
     const counterEl = document.getElementById('blessings-counter');
 
-    let currentBlessings = parseInt(localStorage.getItem('mulekar_blessings_count') || '108', 10);
+    let currentBlessings = parseInt(localStorage.getItem('mulebar_blessings_count') || '108', 10);
     if (counterEl) counterEl.textContent = currentBlessings;
 
     if (blowBtn && mainCandle) {
@@ -519,7 +519,7 @@
           if (hintText) hintText.textContent = '🎉 साजिरीला वाढदिवसाच्या अनंत शुभेच्छा!';
           
           currentBlessings += 1;
-          localStorage.setItem('mulekar_blessings_count', currentBlessings);
+          localStorage.setItem('mulebar_blessings_count', currentBlessings);
           if (counterEl) counterEl.textContent = currentBlessings;
 
           showToast('🎂 साजिरीला वाढदिवसाचे शुभाशीर्वाद मिळाले! धन्यवाद!');
@@ -535,7 +535,7 @@
       blessBtn.addEventListener('click', () => {
         audioManager.playChime();
         currentBlessings += 1;
-        localStorage.setItem('mulekar_blessings_count', currentBlessings);
+        localStorage.setItem('mulebar_blessings_count', currentBlessings);
         if (counterEl) counterEl.textContent = currentBlessings;
         if (heartsSim) {
           const rect = blessBtn.getBoundingClientRect();
@@ -560,11 +560,11 @@
   }
 
   // =========================================================================
-  // 9. FLOATING CONTROLS (Music, Hearts, Language)
+  // 9. FLOATING CONTROLS (Music, WhatsApp Share, Language)
   // =========================================================================
   function setupFloatingControls() {
     const musicBtn = document.getElementById('music-toggle-btn');
-    const petalsBtn = document.getElementById('petals-toggle-btn');
+    const shareBtn = document.getElementById('share-quick-btn');
     const langBtn = document.getElementById('lang-toggle-btn');
     const langLabel = document.getElementById('lang-label');
     const subtitles = document.querySelectorAll('.subtitle-text');
@@ -575,11 +575,14 @@
       });
     }
 
-    if (petalsBtn) {
-      petalsBtn.addEventListener('click', () => {
-        if (heartsSim) {
-          heartsSim.toggle();
-        }
+    if (shareBtn) {
+      shareBtn.addEventListener('click', () => {
+        const shareUrl = window.location.href;
+        const shareText = `🕉️ *शुभ मंगलम्* 🕉️\n\nनवीन वास्तूच्या शुभ प्रवेशाचा मंगल सोहळा आणि साजिरीच्या वाढदिवसाच्या आनंदाचा सुंदर मिलाफ!\n\nसस्नेह निमंत्रण:\nगृहप्रवेश व साजिरीचा वाढदिवस समारंभ 🎉🏡\n\n📅 दिनांक: ०३ ऑक्टोबर २०२६ (शनिवार)\n⏰ स्नेहभोजन: सायंकाळी ०६.०० वा. पासून\n📍 ठिकाण: Flat No. 301, Narayana Enclave, Wadi Dhaba, नागपूर\n\nआपण सहकुटुंब उपस्थित राहून प्रेम व आशीर्वाद द्यावे ही नम्र विनंती.\n- मुळेबर परिवार\n\n👉 डिजिटल आमंत्रण पत्रिका पाहण्यासाठी येथे क्लिक करा: \n${shareUrl}`;
+
+        const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`;
+        window.open(whatsappUrl, '_blank');
+        showToast('📲 WhatsApp उघडत आहे...');
       });
     }
 
